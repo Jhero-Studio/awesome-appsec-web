@@ -66,6 +66,7 @@
 - [Nuclei](https://github.com/projectdiscovery/nuclei) - Extremely fast, template-driven vulnerability scanner powered by community-curated YAML rules.
 - [Schemathesis](https://github.com/schemathesis/schemathesis) - Property-based testing tool that automatically generates test cases from OpenAPI and GraphQL specifications.
 - [OWASP Amass](https://github.com/owasp-amass/amass) - Advanced tool for network mapping of attack surfaces and external asset discovery.
+- - [HackerMe](https://hackerme.ai) - External website security scanner that reports findings in plain language, with a free tier for daily automated scans.
 
 ---
 
