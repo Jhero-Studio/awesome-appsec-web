@@ -55,6 +55,7 @@
 - [Brakeman](https://brakemanscanner.org/) - Static analysis security scanner designed specifically for Ruby on Rails applications.
 - [GoSec](https://github.com/securego/gosec) - AST-based static analysis security scanner for inspecting Go source code for security flaws.
 - [Bandit](https://github.com/PyCQA/bandit) - Tool designed to find common security issues in Python code by analyzing AST nodes.
+- [Molosk](https://molosk.com) - Dependency security platform with a local scanner (84 rules, code stays local), dependency reputation score (0-100), 3D dependency map, GitHub PR check, and MCP integration, proprietary/freemium with a free account..
 
 ---
 
